@@ -1,6 +1,6 @@
 # Hi, I'm Samvel 👋
 
-🎓 Full-stack development learner, currently building my foundation with **Core Java** (L&T EduTech) and learning by shipping real projects.
+🎓 Computer Science Engineering (CSE) student and full-stack development learner, currently building my foundation with **Core Java** (L&T EduTech) and learning by shipping real projects.
 
 📍 Chennai, India
 
